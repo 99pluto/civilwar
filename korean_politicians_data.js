@@ -12,7 +12,7 @@
  *
  * ⚠️ 나무위키(namu.wiki)는 출처로 사용하지 않습니다.
  * ─────────────────────────────────────────────────────────────
- * 최종 업데이트: 2026-06-27 | 노드 45명 | 링크 약 60개
+ * 최종 업데이트: 2026-11-22 | 노드 45명 | 링크 약 60개
  * 출처: 코트워치 '내란 법정의 161인', 경향신문, 한국일보, YTN,
  *        서울신문, 법률신문, 뉴스1, 시사IN 등 공신력 있는 언론사
  */
@@ -78,7 +78,21 @@ nodes: [
       { date:"2026.02.19", title:"내란 우두머리 1심 무기징역 선고",
         desc:"서울중앙지법 형사25부, 내란우두머리 혐의 유죄. 역대 전직 대통령 중 최중형.",
         color:"#7f1d1d",
-        sources:[{label:"법률신문", url:"https://www.lawtimes.co.kr/news/articleView.html?idxno=216532"}] }
+        sources:[{label:"법률신문", url:"https://www.lawtimes.co.kr/news/articleView.html?idxno=216532"}] },
+      { date:"2026.06.25", title:"내란 우두머리 2심(항소심) 재개",
+        desc:"서울고법 내란전담재판부에서 항소심 재개. 특검이 1심 무기징역보다 높은 사형을 구형. 양측 모두 항소. 선고 시점 미정.",
+        color:"#7f1d1d",
+        sources:[{label:"파이낸셜뉴스", url:"https://www.fnnews.com/news/202606251424474152"},
+                 {label:"네이트뉴스", url:"https://m.news.nate.com/view/20260625n34636"}] },
+      { date:"2026.11.04", title:"공직선거법 위반 2심 항소기각",
+        desc:"서울고법, 공직선거법 위반 1심 징역 1년 6개월·집행유예 3년 형량 그대로 유지. 항소기각. 국민의힘 선거보조금 397억원 반환 위기. 상고 여부 미정.",
+        color:"#b45309",
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202611042129015"},
+                 {label:"서울신문", url:"https://www.seoul.co.kr/news/society/2026/11/04/20261104500196"}] },
+      { date:"2026.11.05", title:"내란 2심 결심·2027.01.26 선고 예정",
+        desc:"서울고법 내란전담재판부, 내란 2심 결심. 특검이 사형 구형한 가운데 선고기일을 2027년 1월 26일로 지정.",
+        color:"#7f1d1d",
+        sources:[{label:"파이낸셜뉴스", url:"https://www.fnnews.com/news/202611051901443112"}] }
     ]
   },
 
@@ -105,7 +119,7 @@ nodes: [
   // ② 내란 가담 장관급·국무위원
   // ════════════════════════════════════════
   {
-    id:"han_ds", name:"한덕수", role:"전 국무총리", period:"1심 징역 23년",
+    id:"han_ds", name:"한덕수", role:"전 국무총리", period:"1심 징역 23년·대법 파기환송",
     color:"#7f1d1d", group:"rebel", ix:.45, iy:.12,
     events:[
       { date:"2024.12.14", title:"1차 대통령 권한대행",
@@ -119,12 +133,17 @@ nodes: [
       { date:"2026.01.21", title:"내란 1심 징역 23년 선고",
         desc:"서울중앙지법, 내란중요임무종사 유죄. '국무회의로 계엄 선포에 기여'라고 판단. 특검 구형보다 높은 중형. 법정구속.",
         color:"#dc2626",
-        sources:[{label:"서울신문", url:"https://www.seoul.co.kr/news/society/2026/01/22/20260122001004"}] }
+        sources:[{label:"서울신문", url:"https://www.seoul.co.kr/news/society/2026/01/22/20260122001004"}] },
+      { date:"2026.11.19", title:"대법원 파기환송 (내란 일부 무죄취지)",
+        desc:"대법원 전원합의체, 국무회의 소집 건의 행위를 무죄 취지(9대3)로 파기환송. 계엄 후 국회 봉쇄·단전 논의 등 행위는 유죄 유지. 대법원이 '12.3 비상계엄은 내란'이라고 처음 판단. 구속 유지.",
+        color:"#b45309",
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202611191903001/"},
+                 {label:"파이낸셜뉴스", url:"https://www.fnnews.com/news/202611191832119604"}] }
     ]
   },
 
   {
-    id:"lee_sm", name:"이상민", role:"전 행정안전부장관", period:"1심 징역 7년",
+    id:"lee_sm", name:"이상민", role:"전 행정안전부장관", period:"2심 징역 9년",
     color:"#7f1d1d", group:"rebel", ix:.36, iy:.20,
     events:[
       { date:"2024.12.03", title:"언론사 단전·단수 지시",
@@ -138,7 +157,12 @@ nodes: [
       { date:"2026.02.12", title:"1심 징역 7년 선고",
         desc:"서울중앙지법 형사32부, 내란중요임무종사 유죄. 언론 통제 직권남용 인정.",
         color:"#dc2626",
-        sources:[{label:"법률신문", url:"https://www.lawtimes.co.kr/news/210389"}] }
+        sources:[{label:"법률신문", url:"https://www.lawtimes.co.kr/news/210389"}] },
+      { date:"2026.05.12", title:"2심(항소심) 징역 9년 선고",
+        desc:"서울고법 내란전담재판부 형사1부, 1심보다 2년 가중한 징역 9년 선고. '원심 형량이 가볍다'는 특검 주장 수용. 소방청장에게 단전·단수 지시한 행위를 중하게 판단.",
+        color:"#7f1d1d",
+        sources:[{label:"SBS뉴스", url:"https://news.sbs.co.kr/news/endPage.do?news_id=N1008558379"},
+                 {label:"뉴시스", url:"https://www.newsis.com/view/NISI20260512_0021280577"}] }
     ]
   },
 
@@ -330,7 +354,11 @@ nodes: [
       { date:"2026.02.19", title:"1심 징역 12년 선고",
         desc:"서울중앙지법, 내란중요임무종사 유죄. 김봉식(10년)보다 중형.",
         color:"#7f1d1d",
-        sources:[{label:"YTN", url:"https://www.ytn.co.kr/_ln/0103_202602191715230814"}] }
+        sources:[{label:"YTN", url:"https://www.ytn.co.kr/_ln/0103_202602191715230814"}] },
+      { date:"2026.10.29", title:"항소심 징역 20년 구형",
+        desc:"서울고법 내란 항소심에서 특검이 징역 20년 구형. 1심 12년에서 대폭 상향. 선고 미정.",
+        color:"#7f1d1d",
+        sources:[{label:"한국경제", url:"https://www.hankyung.com/article/2026102931977"}] }
     ]
   },
 
@@ -345,7 +373,11 @@ nodes: [
       { date:"2026.02.19", title:"1심 징역 10년 선고",
         desc:"서울중앙지법, 내란중요임무종사 유죄.",
         color:"#7f1d1d",
-        sources:[{label:"한국일보", url:"https://www.hankookilbo.com/News/Read/A2024121215260002891"}] }
+        sources:[{label:"한국일보", url:"https://www.hankookilbo.com/News/Read/A2024121215260002891"}] },
+      { date:"2026.10.29", title:"항소심 징역 15년 구형",
+        desc:"서울고법 내란 항소심에서 특검이 징역 15년 구형. 1심 10년에서 상향. 선고 미정.",
+        color:"#7f1d1d",
+        sources:[{label:"한국경제", url:"https://www.hankyung.com/article/2026102931977"}] }
     ]
   },
 
@@ -382,7 +414,11 @@ nodes: [
       { date:"2026.02.19", title:"1심 징역 30년 선고",
         desc:"서울중앙지법, 내란중요임무종사 등 유죄. 피고인 중 최중형.",
         color:"#7f1d1d",
-        sources:[{label:"법률신문", url:"https://www.lawtimes.co.kr/news/articleView.html?idxno=216532"}] }
+        sources:[{label:"법률신문", url:"https://www.lawtimes.co.kr/news/articleView.html?idxno=216532"}] },
+      { date:"2026.10.29", title:"항소심 무기징역 구형",
+        desc:"서울고법 내란 항소심에서 특검이 무기징역 구형. 1심 30년에서 최고형으로 상향. 선고 미정.",
+        color:"#7f1d1d",
+        sources:[{label:"한국경제", url:"https://www.hankyung.com/article/2026102931977"}] }
     ]
   },
 
@@ -397,7 +433,11 @@ nodes: [
       { date:"2026.02.19", title:"1심 징역 18년 선고",
         desc:"서울중앙지법, 내란중요임무종사 유죄.",
         color:"#7f1d1d",
-        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501151200001"}] }
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501151200001"}] },
+      { date:"2026.10.29", title:"항소심 징역 30년 구형",
+        desc:"서울고법 내란 항소심에서 특검이 징역 30년 구형. 1심 18년에서 대폭 상향. 선고 미정.",
+        color:"#7f1d1d",
+        sources:[{label:"한국경제", url:"https://www.hankyung.com/article/2026102931977"}] }
     ]
   },
 
@@ -409,15 +449,20 @@ nodes: [
         desc:"정보사 요원 40여명 명단을 노상원에게 누설. 비선 제2수사단 구성 가담. 국회의원 체포조 지원.",
         color:"#dc2626",
         sources:[{label:"한국일보", url:"https://www.hankookilbo.com/news/article/amp/A2026051514400000619"}] },
-      { date:"2026.05", title:"내란중요임무종사 징역 5년 구형",
-        desc:"특검, '군 조직 사유화' 비판하며 징역 5년 구형. 선고 예정.",
+      { date:"2026.05", title:"내란중요임무종사 징역 20년 구형",
+        desc:"특검, '군 조직 사유화' 비판하며 징역 20년 구형.",
         color:"#7f1d1d",
-        sources:[{label:"한국일보", url:"https://www.hankookilbo.com/news/article/amp/A2026051514400000619"}] }
+        sources:[{label:"한국일보", url:"https://www.hankookilbo.com/news/article/amp/A2026051514400000619"}] },
+      { date:"2026.09.21", title:"1심 징역 12년 선고",
+        desc:"서울중앙지법 형사합의26부, 내란중요임무종사 등 유죄.",
+        color:"#7f1d1d",
+        sources:[{label:"파이낸셜뉴스", url:"https://www.fnnews.com/news/202609211610109232"},
+                 {label:"이투데이", url:"https://www.etoday.co.kr/news/view/2628152"}] }
     ]
   },
 
   {
-    id:"yeo_ih", name:"여인형", role:"전 국군방첩사령관", period:"1심 진행 중",
+    id:"yeo_ih", name:"여인형", role:"전 국군방첩사령관", period:"1심 징역 18년",
     color:"#7f1d1d", group:"rebel", ix:.80, iy:.52,
     events:[
       { date:"2024.12.03", title:"방첩사령관으로 계엄 투입·체포 지시",
@@ -427,12 +472,17 @@ nodes: [
       { date:"2025.01", title:"체포·구속기소",
         desc:"내란중요임무종사 혐의로 체포·구속기소. 군사법원에서 서울중앙지법으로 이송.",
         color:"#7f1d1d",
-        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202502062022001"}] }
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202502062022001"}] },
+      { date:"2026.09.21", title:"1심 징역 18년 선고",
+        desc:"서울중앙지법 형사합의26부, 내란중요임무종사 등 유죄. 특검 구형(징역 30년)보다 낮은 중형. 법정구속.",
+        color:"#7f1d1d",
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202609211557001"},
+                 {label:"뉴스1", url:"https://www.news1.kr/society/court-prosecution/6297713"}] }
     ]
   },
 
   {
-    id:"kwak", name:"곽종근", role:"전 특수전사령관", period:"1심 진행 중",
+    id:"kwak", name:"곽종근", role:"전 특수전사령관", period:"1심 징역 9년",
     color:"#7f1d1d", group:"rebel", ix:.86, iy:.60,
     events:[
       { date:"2024.12.03", title:"국회 봉쇄·선관위 병력 투입",
@@ -442,12 +492,17 @@ nodes: [
       { date:"2024–2025", title:"파면·구속기소",
         desc:"내란중요임무종사 혐의로 파면 및 구속기소.",
         color:"#7f1d1d",
-        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501031057001"}] }
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501031057001"}] },
+      { date:"2026.09.21", title:"1심 징역 9년 선고",
+        desc:"서울중앙지법 형사합의26부, 내란중요임무종사 등 유죄. 특검 구형(징역 20년)의 절반 이하 선처. 법정구속.",
+        color:"#7f1d1d",
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202609211557001"},
+                 {label:"파이낸셜뉴스", url:"https://www.fnnews.com/news/202609211610109232"}] }
     ]
   },
 
   {
-    id:"park_as", name:"박안수", role:"전 육군참모총장(계엄사령관)", period:"1심 진행 중",
+    id:"park_as", name:"박안수", role:"전 육군참모총장(계엄사령관)", period:"1심 징역 10년",
     color:"#7f1d1d", group:"rebel", ix:.90, iy:.44,
     events:[
       { date:"2024.12.03", title:"계엄사령관 임명·육군 병력 동원",
@@ -457,12 +512,17 @@ nodes: [
       { date:"2025", title:"구속기소",
         desc:"내란중요임무종사 혐의 구속기소.",
         color:"#7f1d1d",
-        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501201200001"}] }
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501201200001"}] },
+      { date:"2026.09.21", title:"1심 징역 10년 선고",
+        desc:"서울중앙지법 형사합의26부, 내란중요임무종사 등 유죄. 법정구속.",
+        color:"#7f1d1d",
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202609211557001"},
+                 {label:"세계일보", url:"https://www.segye.com/newsView/20260921516318"}] }
     ]
   },
 
   {
-    id:"lee_jw", name:"이진우", role:"전 수도방위사령관", period:"1심 진행 중",
+    id:"lee_jw", name:"이진우", role:"전 수도방위사령관", period:"1심 징역 15년",
     color:"#7f1d1d", group:"rebel", ix:.92, iy:.56,
     events:[
       { date:"2024.12.03", title:"수도방위사령관으로 계엄 병력 배치",
@@ -472,7 +532,12 @@ nodes: [
       { date:"2025", title:"구속기소",
         desc:"내란혐의로 구속기소. 파면.",
         color:"#7f1d1d",
-        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501201200001"}] }
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202501201200001"}] },
+      { date:"2026.09.21", title:"1심 징역 15년 선고",
+        desc:"서울중앙지법 형사합의26부, 내란중요임무종사 등 유죄. 법정구속.",
+        color:"#7f1d1d",
+        sources:[{label:"경향신문", url:"https://www.khan.co.kr/article/202609211557001"},
+                 {label:"파이낸셜뉴스", url:"https://www.fnnews.com/news/202609211610109232"}] }
     ]
   },
 
@@ -805,7 +870,7 @@ nodes: [
   // ⑬ 김건희 국정개입·매관매직 관계
   // ════════════════════════════════════════
   {
-    id:"kim_kgh", name:"김건희", role:"전 대통령 배우자", period:"매관매직 1심 징역 7년·도이치 2심 징역 4년",
+    id:"kim_kgh", name:"김건희", role:"전 대통령 배우자", period:"매관매직 2심 징역 5년·도이치 2심 징역 4년",
     color:"#be123c", group:"rebel", ix:.46, iy:.39,
     events:[
       { date:"2024.12.03", title:"비상계엄 직접 가담은 없음·사법리스크가 계엄 동기",
@@ -825,7 +890,12 @@ nodes: [
         desc:"서울중앙지법 형사합의21부, 특정범죄가중처벌법상 알선수재 전부 유죄. 이봉관 서희건설 회장으로부터 반클리프 목걸이 등 1억380만원, 이배용 전 국가교육위원장으로부터 금거북이 265만원, 서성빈으로부터 바쉐론 콘스탄틴 시계 3990만원 수수. 추징금 6480만원 별도.",
         color:"#7f1d1d",
         sources:[{label:"법률신문", url:"https://www.lawtimes.co.kr/news/articleView.html?idxno=222657"},
-                 {label:"서울신문", url:"https://www.seoul.co.kr/news/society/law/2026/06/26/20260626500200"}] }
+                 {label:"서울신문", url:"https://www.seoul.co.kr/news/society/law/2026/06/26/20260626500200"}] },
+      { date:"2026.09.22", title:"매관매직 2심(항소심) 징역 5년으로 감형",
+        desc:"서울고법 항소심, 1심 징역 7년에서 5년으로 감형. 바쉐론 콘스탄틴 시계(3990만원)·세한도 복제품 수수 부분 무죄. 반클리프 목걸이·금거북이 등 나머지 혐의 유죄 유지. 추징금도 6480만원→2440만원 감액.",
+        color:"#dc2626",
+        sources:[{label:"MBC뉴스", url:"https://imnews.imbc.com/news/2026/society/article/6853524_36918.html"},
+                 {label:"서울신문", url:"https://www.seoul.co.kr/news/society/law/2026/09/22/20260922500247"}] }
     ]
   },
 
